@@ -30,7 +30,7 @@ architecture Behavioral of reset_sync is
     signal meta1 : std_logic := '0';
     signal meta2 : std_logic := '0';
 
-    -- Tell Vivado these are an async-reset synchroniser; place them
+    -- async-reset synchroniser; place them
     -- physically adjacent and don't optimise them away.
     attribute ASYNC_REG          : string;
     attribute ASYNC_REG of meta1 : signal is "TRUE";
